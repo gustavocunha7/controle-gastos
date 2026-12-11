@@ -1,0 +1,22 @@
+/* Identidade visual do Controle de Gastos. */
+:root { --navy: #1d394e; --nav-active: #315872; --green: #18804c; }
+body { font-family: Arial, Helvetica, sans-serif; color: #193344; background: #f7f9fb; }
+.sidebar { background: var(--navy); color: #eef5fa; }
+.sidebar .active { background: var(--nav-active); color: #fff; box-shadow: inset 3px 0 #63d6a5; }
+.sidebar nav span { color: #d5e1e9; }
+.nav-icon { width: 17px; height: 17px; flex: 0 0 17px; }
+.section-header { color: var(--green); border-bottom: 1px solid #75a590; }
+.summary { background: white; border: 1px solid #dce6df; border-left: 4px solid var(--green); box-shadow: 0 4px 18px #1933440b; }
+.total, .edit { color: var(--green); }
+.delete { color: #b42332; }
+.action { background: var(--green); color: white; }
+button:disabled { cursor: default; opacity: 1; }
+.table-wrap, .expense-card { background: white; border: 1px solid #d9dfe2; box-shadow: 0 4px 18px #1933440b; }
+thead { background: #edf1f4; color: #4b606e; }
+tbody th, .amount { font-weight: 600; }
+tbody tr { border-top: 1px solid #d9dfe2; }
+.food { background: #e5f4ea; color: #216b41; }
+.transport { background: #e9f0fb; color: #31598c; }
+.leisure { background: #f0eafb; color: #694899; }
+.intro, .count, .date, .expense-meta, .note { color: #596b78; }
+.expense-action { border-top: 1px solid #edf1f4; }
